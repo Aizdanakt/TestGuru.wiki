@@ -1,2 +1,2 @@
 Welcome to the TestGuru wiki!
-![](https://ibb.co/fG8T3MW)
+[er-diagram](https://ibb.co/fG8T3MW)
